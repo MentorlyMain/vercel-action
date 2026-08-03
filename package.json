@@ -27,7 +27,7 @@
     "@actions/exec": "^1.0.3",
     "@actions/github": "^2.1.1",
     "@octokit/webhooks": "latest",
-    "axios": "~0.18.1",
+    "axios": "~0.33.0",
     "common-tags": "^1.8.0",
     "vercel": "20.1.1"
   },
